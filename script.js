@@ -1,6 +1,26 @@
 const projects = [
   {
     id: 1,
+    title: 'Meduta - Undangan Digital',
+    category: 'Undangan Digital',
+    type: 'Pernikahan',
+    year: '2026',
+    role: 'Undangan Digital Designer',
+    tools: ['VS Code', 'Next.js', 'Tailwind CSS', 'JavaScript'],
+    image: 'assets/projects/Meduta-Undangan Digital/Meduta-undangan.webp',
+    description:
+      'Meduta - Undangan Digital adalah layanan desain undangan digital yang dirancang untuk memberikan pengalaman pengguna yang unik dan menarik, sehingga memudahkan proses pembuatan dan berbagi undangan.',
+    challenge:
+      'Menghadirkan desain yang menarik dan responsif untuk berbagai perangkat.',
+    solution:
+      'Saya mengembangkan sistem desain modular yang fleksibel dan mengoptimalkan proses pengembangan untuk memastikan kualitas tetap terjaga sambil mengurangi waktu pengembangan.',
+    gallery: [
+      'assets/projects/Meduta-Undangan Digital/Meduta-undangan.webp'
+    ],
+    liveUrl: 'https://meduta.my.id'
+  },
+  {
+    id: 2,
     title: 'PDF COMPRESSED',
     category: 'DOCUMENTATION',
     type: 'COMPRESSION',
@@ -20,7 +40,7 @@ const projects = [
     liveUrl: '#'
   },
   {
-    id: 2,
+    id: 3,
     title: 'Activator win 10 & Office 365,2021',
     category: 'Software Development',
     type: 'Activation Tool',
@@ -40,7 +60,7 @@ const projects = [
     liveUrl: '#'
   },
   {
-    id: 3,
+    id: 4,
     title: 'Webapp Absensi',
     category: 'Pengembangan Web',
     type: 'web-development',
@@ -61,7 +81,7 @@ const projects = [
     liveUrl: '#'
   },
   {
-    id: 4,
+    id: 5,
     title: 'Desain Grafis',
     category: 'Desain Grafis',
     type: 'Desain-Grafis',
@@ -99,7 +119,7 @@ const projects = [
     liveUrl: '#'
   },
   {
-    id: 5,
+    id: 6,
     title: 'Game Education',
     category: 'Education',
     type: 'game-development',
